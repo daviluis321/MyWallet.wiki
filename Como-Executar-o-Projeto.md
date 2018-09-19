@@ -1,18 +1,18 @@
 **Quais as Tecnologias estão sendo executadas no Projeto**
-O sistema está sendo desenvolvido no ubuntu 16.04, com python 3.6.6 e o django 2.1.1.
+<p>O sistema está sendo desenvolvido no ubuntu 16.04, com python 3.6.6 e o django 2.1.1.</p>
 
 **Como Instalar o Python 3.6.6 no Linux**
-sudo apt-get update
-sudo apt-get install python3.6
+<p>sudo apt-get update</p>
+<p>sudo apt-get install python3.6</p>
 
 **Criação de um Ambiente Virtual no Linux**
-sudo pip3.6 install virtualenv
+<p>sudo pip3.6 install virtualenv</p>
 
 **Instalando o Django**
-pip install django
+<p>pip install django</p>
 
 **Executando o Projeto**
-python manage.py runserver
+<p>python manage.py runserver</p>
 
 **Executando Teste**
-python manage.py tests
+<p>python manage.py tests</p>
