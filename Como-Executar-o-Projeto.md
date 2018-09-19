@@ -8,7 +8,7 @@
 **Criação de um Ambiente Virtual no Linux**
 <p>sudo pip3.6 install virtualenv</p>
 
-** Ativação do Ambiente Virtual **
+**Ativação do Ambiente Virtual**
 <p>source venv/bin/activate</p>
 
 **Instalando o Django**
