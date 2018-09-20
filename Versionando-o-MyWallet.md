@@ -14,3 +14,9 @@
 **Fazendo o commit Arquivo**
 
 <p>git commit -m "Seu Commit"</p>
+
+**Renomeando o Commit**
+
+<p>git rebase -i --root</p>
+
+
