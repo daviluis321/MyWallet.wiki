@@ -1,6 +1,6 @@
 **Iniciando o Projeto**
 <p>git init</p>
-**Verificando o Status**
+****Verificando o Status****
 <p>git status</p>
 **Adicionando na Sala de Espera para o commit**
 <p>git add nomeArquivo.suaExtensão</p>
