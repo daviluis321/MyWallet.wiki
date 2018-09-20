@@ -10,6 +10,7 @@
 
 <p>git add nomeArquivo.suaExtensão</p>
 <p>git add . (Adicionando Todos os Arquivos)</p>
+
 **Fazendo o commit Arquivo**
 
 <p>git commit -m "Seu Commit"</p>
