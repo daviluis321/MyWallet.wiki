@@ -19,4 +19,33 @@
 
 <p>git rebase -i --root</p>
 
+**Vendo todas as versões do git**
+
+<p>git log --pretty=oneline</p>
+
+**Criando Versões**
+
+<p>git tag -a versao idCommitVersao -m "Informação Sobre o Arquivo"</p>
+
+**Ir para uma determinada Versão**
+
+<p>git checkout nomeDestino</p>
+
+**Listar Branchs**
+<p>git branch</p>
+
+**Criar Branchs**
+<p>git branch nomeBranch</p>
+
+**Como juntar as Branchs**
+<p>git merge teste</p>
+
+**Deletar Branch**
+<p>git branch -d teste</p>
+
+**Abrir Interface do Git para Visualizar as Ramificações**
+<p>gitk</p>
+
+
+ 
 
