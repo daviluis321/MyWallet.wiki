@@ -4,6 +4,6 @@
 <p>git status</p>
 **Adicionando na Sala de Espera para o commit**
 <p>git add nomeArquivo.suaExtensão</p>
-<p>git add . (Adicionando Todos os Arquivos)/p>
+<p>git add . (Adicionando Todos os Arquivos)</p>
 **Fazendo o commit Arquivo**
 <p>git commit -m "Seu Commit"</p>
