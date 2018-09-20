@@ -2,7 +2,7 @@
 
 <p>git init</p>
 
-** Verificando o Status **
+**Verificando o Status**
 
 <p>git status</p>
 
