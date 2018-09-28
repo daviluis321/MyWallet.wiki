@@ -46,6 +46,16 @@
 **Abrir Interface do Git para Visualizar as Ramificações**
 <p>gitk</p>
 
+**Lista de hash dos últimos 5 commits**
+<p>git log -n 5</p>
+
+**Voltar para o commit especifico**
+<p>git reset --hard "nome da tag ou Hash do Commit !"</p>
+
+**Realizar o push da alteração**
+<p>git push origin HEAD --force</p>
+
 
  
 
+ 
