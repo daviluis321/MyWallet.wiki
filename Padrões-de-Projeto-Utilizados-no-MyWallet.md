@@ -3,4 +3,4 @@
 2. Template Inheritance;
 3. Active Record;
 4. Class-Based Views
-5. Decorator
+5. Minxis
